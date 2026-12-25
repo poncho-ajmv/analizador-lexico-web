@@ -1,13 +1,15 @@
-# 🔍 Analizador Léxico Generalizado (Web)
+# 🔍 General-Purpose Lexical Analyzer (Web)
 
-Aplicación web construida con React que permite analizar archivos de texto o JSON mediante un motor léxico personalizado. Detecta tokens, errores léxicos, comandos e instrucciones, y permite generar reportes o árboles de derivación visualizables.
+*[Leer en español](README.es.md)*
+
+A web application built with React that analyzes text or JSON files with a custom lexical engine. It detects tokens, lexical errors, commands and instructions, and generates reports or derivation trees you can visualize.
 
 ---
 
-## 🚀 Instalación local
+## 🚀 Local installation
 
 ```bash
-git clone https://github.com/tu_usuario/analizador-lexico-web.git
+git clone https://github.com/poncho-ajmv/analizador-lexico-web.git
 cd analizador-lexico-web
 npm install
 npm start
@@ -15,30 +17,30 @@ npm start
 
 ---
 
-## 🧰 Tecnologías utilizadas
+## 🧰 Technologies
 
-- React (Vite o CRA)
-- JavaScript moderno (ES6+)
+- React (Create React App)
+- Modern JavaScript (ES6+)
 - HTML5 / CSS3 (custom + inline)
-- Blob API para generación de archivos
-- Graphviz (.dot) para árbol de derivación
+- Blob API for file generation
+- Graphviz (.dot) for the derivation tree
 
 ---
 
-## ✨ Características principales
+## ✨ Main features
 
-- Carga de archivos `.txt`, `.json` o personalizados
-- Análisis léxico de operaciones matemáticas y tokens
-- Extracción de comentarios simples y múltiples
-- Identificación de errores léxicos
-- Generación de reportes en HTML
-- Exportación de árbol sintáctico en `.dot`
-- Consola integrada en tiempo real
-- Archivo de ejemplo precargado al iniciar
+- Loads `.txt`, `.json` or custom files
+- Lexical analysis of math operations and tokens
+- Extraction of single-line and multi-line comments
+- Lexical error detection
+- HTML report generation
+- Syntax tree export to `.dot`
+- Built-in real-time console
+- Sample file preloaded on startup
 
 ---
 
-## 📂 Estructura del proyecto
+## 📂 Project structure
 
 ```bash
 src/
@@ -57,7 +59,9 @@ src/
 
 ---
 
-## 🧪 Ejemplo precargado (al iniciar)
+## 🧪 Preloaded example (on startup)
+
+The keywords are in Spanish because that is the language the analyzer reads.
 
 ```json
 {
@@ -85,6 +89,6 @@ src/
 
 ---
 
-## 🧾 Licencia
+## 🧾 License
 
-Este proyecto se distribuye bajo la licencia MIT.
+This project is distributed under the MIT license.
